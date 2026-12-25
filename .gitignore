@@ -1,0 +1,30 @@
+# code editor
+.vscode
+/design_prototypes
+node_modules
+
+# test & build artefacts
+test-results
+playwright-report
+.playwright
+tools/_tmp_*
+tools/_*.mjs
+
+# private material: the Pro build, Zaya Cloud, the sales page, signing keys, ledgers and
+# encrypted books never belong here
+/pro/
+/lib/js/pro-features/
+/cloud/
+/site/
+/server/
+/render.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+*.zenc
+*.jsonl
+.env
+.env.*
+.dev.vars
+.zaya-pro/
